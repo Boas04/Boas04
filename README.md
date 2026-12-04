@@ -41,13 +41,6 @@ These days, I'm getting more comfortable with Linux, strengthening my programmin
   <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,linux,kali&theme=dark&perline=8" alt="MySQL, Git, GitHub, VS Code, Linux and Kali Linux" />
 </p>
 
-## `~/selected-work`
-
-| Project | What I worked on | Tech |
-| :-- | :-- | :-- |
-| **Soundora** | Responsive music web application exploring the Spotify Web API | React, Tailwind CSS |
-| **BotUP** | Rule-based chatbot for information about Universitas Pancasila | Python |
-| **News Management System** | News publishing and administration dashboard | Laravel, Filament, MySQL |
 
 <sub>More projects and experiments: <a href="https://github.com/Boas04?tab=repositories">github.com/Boas04?tab=repositories</a></sub>
 
