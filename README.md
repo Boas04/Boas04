@@ -16,15 +16,15 @@ I build software and enjoy understanding the systems behind it. My interests sit
 
 These days, I'm getting more comfortable with Linux, strengthening my programming skills, and exploring security concepts through hands-on practice.
 
-```bash
-$ whoami
-abner-gultom
-
-$ cat focus.txt
-software development | linux | networking | security fundamentals
-
-$ echo "Keep building. Keep learning."
-Keep building. Keep learning.
+```text
+       .--.          abner@github
+      |o_o |         ──────────────────────────
+      |:_/ |         Role     : Informatics Student
+     //   \ \        Focus    : Network & Cyber Security
+    (|     | )       Campus   : Universitas Pancasila
+   /'\_   _/`\       Location : Indonesia
+   \___)=(___/       Status   : Learning & Building
+                     Interests: Security, Networks, Linux
 ```
 
 ## `~/toolkit`
